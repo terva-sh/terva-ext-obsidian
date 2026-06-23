@@ -1,0 +1,34 @@
+{
+  "name": "obsidian",
+  "version": "0.2.0",
+  "exec": "./run.sh",
+  "language": "go",
+  "description": "Read/write Obsidian vaults natively — multi-vault from one process, scoped by vaultId",
+  "enabled": true,
+  "config": [
+    {
+      "key": "roots",
+      "label": "Vault roots",
+      "type": "string",
+      "description": "Colon-separated parent folders to scan for vaults; each immediate subfolder with a .obsidian/ is a vault. Example: /mnt/c/Users/me/Documents/Obsidian"
+    },
+    {
+      "key": "defaultVaultId",
+      "label": "Default vault id",
+      "type": "string",
+      "description": "Vault id used when a tool omits vaultId (also settable live via the /obsidian panel)."
+    },
+    {
+      "key": "explicitVaults",
+      "label": "Explicit-only vault globs",
+      "type": "string",
+      "description": "Colon-separated vault-id globs that stay readable by exact id but are excluded from the *_all_vaults tools and never an implicit default. Example: r18*"
+    },
+    {
+      "key": "excludeVaults",
+      "label": "Hidden vault globs",
+      "type": "string",
+      "description": "Colon-separated vault-id globs hidden entirely — not discovered or readable by any tool. Example: r18*"
+    }
+  ]
+}

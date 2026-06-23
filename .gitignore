@@ -1,0 +1,7 @@
+# build output (the launcher's binary; exec target of run.sh)
+/terva-ext-obsidian
+/bin/
+
+# the extension's writable config/data lives in $TERVA_HOME/ext-data/obsidian/,
+# never in the repo — but ignore a stray local copy used for scratch testing
+config.json
